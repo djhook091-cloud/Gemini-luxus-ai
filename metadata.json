@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Pulse",
+  "description": "A world-class AI assistant featuring advanced text chat, real-time voice conversations, and high-quality image generation powered by Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
